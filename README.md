@@ -9,7 +9,11 @@ go install
 ```
 
 ## Usage
-First, run project with :
+First, create database with name `kc-test` in MySQL
+```bash
+CREATE DATABASE kc-test;
+```
+Then, run project with :
 ```bash
 go run main.go
 ```
